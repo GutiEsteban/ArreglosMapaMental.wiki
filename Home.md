@@ -1,0 +1,1 @@
+Oprime aqui para ver mapa mental de los arreglos : [https://lucid.app/lucidchart/invitations/accept/inv_c9a6382b-fd75-4ab8-8260-51dd7240279a?viewport_loc=-4180%2C-1692%2C7632%2C3679%2C0_0](https://lucid.app/lucidchart/invitations/accept/inv_c9a6382b-fd75-4ab8-8260-51dd7240279a?viewport_loc=-4180%2C-1692%2C7632%2C3679%2C0_0)
